@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100d16"><title>COLLEGE / 26</title>
+<style>
+:root{color-scheme:dark;--bg:#100d16;--panel:#1b1624;--panel2:#241c30;--line:#382b49;--text:#f4effa;--muted:#a99bb8;--accent:#bd8cff;--accent2:#8b5bd1;--danger:#ff788b;--ok:#9ad9b0}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#302044 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;padding:env(safe-area-inset-top) 14px calc(24px + env(safe-area-inset-bottom))}header{padding:24px 2px 18px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:1.6px;font-size:21px}.brand span{color:var(--accent)}.sub{font-size:12px;color:var(--muted);margin-top:3px}.pill{border:1px solid var(--line);background:#20192a;color:var(--accent);border-radius:30px;padding:7px 11px;font-size:12px}.hero{background:linear-gradient(135deg,#2c1e3c,#1b1624 70%);border:1px solid #49335f;border-radius:20px;padding:18px;margin-bottom:16px}.hero h1{font-size:22px;margin:0 0 4px}.hero p{margin:0;color:var(--muted);font-size:13px}.weekrow{display:flex;gap:8px;align-items:center;margin-top:15px}.weekrow input{flex:1;min-width:0}.tabs{display:flex;gap:7px;overflow:auto;padding:2px 0 13px}.tab{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:9px 13px;border-radius:12px}.tab.active{background:var(--accent2);border-color:var(--accent2);color:white}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:9px 1px 10px}.sectionhead h2{font-size:17px;margin:0}.btn{border:0;border-radius:12px;padding:10px 13px;background:var(--accent2);color:white;font-weight:650}.btn.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--text)}.btn.danger{background:#48212c;color:#ffb5c0}.day{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:13px;margin-bottom:10px}.daytop{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.daytop strong{font-size:15px}.count{font-size:11px;color:var(--muted)}.lesson{display:grid;grid-template-columns:78px 1fr auto;gap:10px;padding:10px 0;border-top:1px solid #30263b;align-items:center}.time{font-size:12px;color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}.subject{font-weight:650}.meta{font-size:12px;color:var(--muted);margin-top:2px}.edit{border:1px solid var(--line);background:#241c30;color:var(--muted);border-radius:9px;padding:7px 9px}.empty{color:var(--muted);font-size:13px;padding:8px 0}.note{font-size:12px;color:var(--muted);margin:14px 2px}.overlay{position:fixed;inset:0;background:#000a;display:none;align-items:flex-end;z-index:5}.overlay.show{display:flex}.sheet{background:#181320;border:1px solid var(--line);border-radius:22px 22px 0 0;padding:20px 16px calc(22px + env(safe-area-inset-bottom));width:100%;max-height:90vh;overflow:auto}.sheet h2{margin:0 0 14px}.field{margin:11px 0}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}input,select{width:100%;background:#100d16;border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--text);font:inherit}input:focus,select:focus{outline:1px solid var(--accent)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:8px;margin-top:17px}.actions button{flex:1}.hidden{display:none!important}.task{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:13px;margin-bottom:9px;display:flex;gap:11px;align-items:flex-start}.task.done{opacity:.55}.task input[type=checkbox]{width:20px;height:20px;accent-color:var(--accent);margin-top:2px;flex:0 0 auto}.taskmain{flex:1;min-width:0}.tasktitle{font-weight:700;overflow-wrap:anywhere}.taskmeta{font-size:12px;color:var(--muted);margin-top:4px}.tasklate{color:var(--danger)}.tasksoon{color:var(--accent)}.taskactions{display:flex;gap:6px}.event{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:13px;margin-bottom:9px;display:flex;gap:11px;align-items:center}.eventdate{min-width:58px;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 5px}.eventdate strong{display:block;font-size:19px;color:var(--accent);line-height:1.1}.eventdate span{font-size:10px;color:var(--muted)}.eventmain{flex:1;min-width:0}.eventtitle{font-weight:700;overflow-wrap:anywhere}.eventmeta{font-size:12px;color:var(--muted);margin-top:4px}.eventcount{font-size:12px;color:var(--accent);margin-top:5px}.eventpast{color:var(--danger)}.progressbar{height:8px;background:#100d16;border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:8px}.progressfill{height:100%;background:linear-gradient(90deg,var(--accent2),var(--accent));border-radius:20px}.subjectcard{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:13px;margin-bottom:9px}.subjectcardtop{display:flex;justify-content:space-between;align-items:center;gap:8px}.subjectcardname{font-weight:700;overflow-wrap:anywhere}.subjectstats{font-size:12px;color:var(--muted);margin-top:5px}.topicrow{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid #30263b}.topicname{flex:1;min-width:0;overflow-wrap:anywhere}.topicrow select{width:auto;max-width:145px;padding:7px;font-size:12px}.topicrow button{padding:7px 8px}.subjectdetail{margin-top:10px;padding-top:5px;border-top:1px solid #30263b}.dashgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.dashcard{margin:0;min-width:0;min-height:120px}.dashlabel{font-size:11px;color:var(--muted);margin-bottom:8px}.dashvalue{font-size:16px;font-weight:750;overflow-wrap:anywhere}.dashmeta{font-size:12px;color:var(--muted);margin-top:5px;overflow-wrap:anywhere}.quickgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quickgrid button{width:100%}@media(max-width:360px){.dashgrid{grid-template-columns:1fr}}.footer{margin-top:22px;text-align:center;color:#756982;font-size:11px}
+</style>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+</head>
+<body>
+<header><div><div class="brand">COLLEGE <span>/ 26</span></div><div class="sub">ТВОЁ УЧЕБНОЕ ПРОСТРАНСТВО</div></div><div class="pill">291 ЛД</div></header>
+<section class="hero"><h1>Расписание</h1><p>Твоя неделя — без лишней суеты.</p><div class="weekrow"><input id="weekLabel" placeholder="Например: 22–27 декабря" aria-label="Название недели"><button class="btn secondary" id="copyWeek">Копировать прошлую</button></div></section>
+<nav class="tabs"><button class="tab active" data-tab="home">Главная</button><button class="tab" data-tab="schedule">Расписание</button><button class="tab" data-tab="homework">Задания</button><button class="tab" data-tab="events">Контроль</button><button class="tab" data-tab="subjects">Предметы</button><button class="tab" data-tab="rules">Мои бригады</button><button class="tab" data-tab="about">О приложении</button></nav>
+<main id="homeView"><div class="sectionhead"><h2>Сегодня</h2><span class="pill" id="todayLabel"></span></div>
+<div class="dashgrid">
+ <section class="day dashcard"><div class="dashlabel">Ближайшая пара</div><div id="dashLesson" class="dashvalue">Загрузка…</div><div id="dashLessonMeta" class="dashmeta"></div></section>
+ <section class="day dashcard"><div class="dashlabel">Ближайшее задание</div><div id="dashTask" class="dashvalue">Загрузка…</div><div id="dashTaskMeta" class="dashmeta"></div></section>
+ <section class="day dashcard"><div class="dashlabel">Следующее событие</div><div id="dashEvent" class="dashvalue">Загрузка…</div><div id="dashEventMeta" class="dashmeta"></div></section>
+ <section class="day dashcard"><div class="dashlabel">Подготовка</div><div id="dashProgress" class="dashvalue">0%</div><div class="progressbar"><div id="dashProgressFill" class="progressfill" style="width:0%"></div></div><div id="dashProgressMeta" class="dashmeta"></div></section>
+</div>
+<div class="sectionhead" style="margin-top:18px"><h2>Быстрый переход</h2></div>
+<div class="quickgrid"><button class="btn secondary" data-go="schedule">Расписание</button><button class="btn secondary" data-go="homework">Задания</button><button class="btn secondary" data-go="events">Контроль</button><button class="btn secondary" data-go="subjects">Предметы</button></div>
+<p class="note">Здесь собраны ближайшие учебные дела и общий прогресс. Данные обновляются автоматически.</p></main>
+<main id="scheduleView" class="hidden"><div class="sectionhead"><h2 id="weekTitle">Текущая неделя</h2><button class="btn" id="addLesson">＋ Пара</button></div><div id="days"></div><p class="note">Изменения сохраняются на этом устройстве автоматически. Перед новой неделей можно скопировать прошлую и поправить только изменения.</p></main>
+<main id="homeworkView" class="hidden"><div class="sectionhead"><h2>Домашние задания</h2><button class="btn" id="addTask">＋ Задание</button></div><div id="taskList"></div><p class="note">Отмечай выполненное — оно останется в списке, но будет приглушено.</p></main>
+<main id="eventsView" class="hidden"><div class="sectionhead"><h2>Зачёты и контрольные</h2><button class="btn" id="addEvent">＋ Событие</button></div><div id="eventList"></div><p class="note">Добавляй даты заранее — приложение покажет, сколько осталось до каждого события.</p></main>
+<main id="subjectsView" class="hidden"><div class="sectionhead"><h2>Мои предметы</h2><button class="btn" id="addSubject">＋ Предмет</button></div><div class="day" id="overallProgress"></div><div id="subjectList"></div><p class="note">Добавляй темы и отмечай, насколько хорошо их знаешь. Прогресс пересчитывается автоматически.</p></main>
+<main id="rulesView" class="hidden"><div class="sectionhead"><h2>Твои бригады</h2></div><div class="day"><div class="lesson"><div class="subject">Английский</div><div class="meta">2 бригады</div><span class="pill">2-я</span></div><div class="lesson"><div class="subject">Бережливое производство</div><div class="meta">2 бригады</div><span class="pill">2-я</span></div><div class="lesson"><div class="subject">Анатомия</div><div class="meta">3 бригады</div><span class="pill">1-я</span></div><div class="lesson"><div class="subject">Здоровый ребёнок</div><div class="meta">3 бригады</div><span class="pill">1-я</span></div><div class="lesson"><div class="subject">Основы МиИ</div><div class="meta">3 бригады</div><span class="pill">1-я</span></div></div><p class="note">Эти правила будут подставляться при добавлении пары. Если конкретная пара не делится на бригады, оставляй поле «Все».</p></main>
+<main id="aboutView" class="hidden"><div class="day"><h2>COLLEGE / 26</h2><p class="meta">Мобильное учебное пространство для группы 291 ЛД.</p><p class="meta">Данные хранятся локально в браузере этого телефона. Делай резервную копию время от времени, чтобы не потерять расписание и учебные записи.</p></div>
+<div class="day"><h3 style="margin:0 0 7px">Резервная копия</h3><p class="meta">Сохрани все данные в JSON-файл. Чтобы восстановить их на этом или другом устройстве, загрузи этот файл обратно.</p>
+<button class="btn" id="backupExport" style="width:100%;margin-top:10px">↓ Скачать резервную копию</button>
+<button class="btn secondary" id="backupImportBtn" style="width:100%;margin-top:8px">↑ Восстановить из копии</button>
+<input id="backupFile" type="file" accept=".json,application/json" class="hidden">
+<p class="note">Восстановление заменит текущие данные данными из файла. Перед этим лучше скачать свежую копию.</p>
+<div id="backupStatus" class="meta" aria-live="polite"></div></div></main>
+<div class="footer">COLLEGE / 26 · версия 0.8</div>
+
+
+<div class="overlay" id="subjectModal"><div class="sheet"><h2 id="subjectModalTitle">Новый предмет</h2>
+<div class="field"><label>Название предмета</label><input id="sName" placeholder="Например: Фармакология"></div>
+<div class="actions"><button class="btn secondary" id="subjectCancel">Отмена</button><button class="btn" id="subjectSave">Сохранить</button></div>
+</div></div>
+<div class="overlay" id="subjectDetailModal"><div class="sheet"><h2 id="subjectDetailTitle">Предмет</h2>
+<div id="topicList"></div>
+<div class="field"><label>Новая тема</label><input id="topicNew" placeholder="Например: Строение сердца"></div>
+<button class="btn" id="topicAdd" style="width:100%">＋ Добавить тему</button>
+<div class="actions"><button class="btn secondary" id="subjectDetailClose">Закрыть</button><button class="btn danger" id="subjectRemove">Удалить предмет</button></div>
+</div></div>
+
+<div class="overlay" id="eventModal"><div class="sheet"><h2 id="eventModalTitle">Новое событие</h2>
+<div class="field"><label>Название</label><input id="eTitle" placeholder="Например: зачёт по анатомии"></div>
+<div class="field"><label>Предмет</label><input id="eSubject" list="subjectOptions" placeholder="Выбери или впиши предмет"></div>
+<div class="grid2"><div class="field"><label>Тип события</label><select id="eType"><option>Зачёт</option><option>Контрольная</option><option>Экзамен</option><option>Другое</option></select></div><div class="field"><label>Дата</label><input id="eDate" type="date"></div></div>
+<div class="field"><label>Подробности (необязательно)</label><input id="eNote" placeholder="Темы, аудитория и т. д."></div>
+<div class="actions"><button class="btn secondary" id="eventCancel">Отмена</button><button class="btn" id="eventSave">Сохранить</button></div>
+<button class="btn danger hidden" id="eventDelete" style="width:100%;margin-top:9px">Удалить событие</button></div></div>
+
+<div class="overlay" id="taskModal"><div class="sheet"><h2 id="taskModalTitle">Новое задание</h2><div class="field"><label>Что нужно сделать?</label><input id="tTitle" placeholder="Например: выучить строение сердца"></div><div class="field"><label>Предмет</label><input id="tSubject" list="subjectOptions" placeholder="Выбери или впиши предмет"></div><div class="field"><label>Срок сдачи</label><input id="tDue" type="date"></div><div class="field"><label>Подробности (необязательно)</label><input id="tNote" placeholder="Страницы, номера заданий и т. д."></div><div class="actions"><button class="btn secondary" id="taskCancel">Отмена</button><button class="btn" id="taskSave">Сохранить</button></div><button class="btn danger hidden" id="taskDelete" style="width:100%;margin-top:9px">Удалить задание</button></div></div>
+<div class="overlay" id="modal"><div class="sheet"><h2 id="modalTitle">Новая пара</h2><div class="field"><label>День недели</label><select id="fDay"><option>Понедельник</option><option>Вторник</option><option>Среда</option><option>Четверг</option><option>Пятница</option><option>Суббота</option><option>Воскресенье</option></select></div><div class="field"><label>Предмет</label><input id="fSubject" list="subjectOptions" placeholder="Начни вводить предмет"><datalist id="subjectOptions"><option value="Здоровый ребёнок"><option value="Основы МиИ"><option value="Иностранный язык"><option value="Английский"><option value="Анатомия"><option value="Основы бережливого производства"></datalist><div class="meta">Преподаватель и постоянный кабинет подставятся автоматически, если они известны.</div></div><div class="grid2"><div class="field"><label>Начало</label><input id="fStart" type="time" value="08:30"></div><div class="field"><label>Конец</label><input id="fEnd" type="time" value="11:50"></div></div><div class="grid2"><div class="field"><label>Кабинет</label><input id="fRoom" placeholder="Автозаполнение или вручную"></div><div class="field"><label>Преподаватель</label><input id="fTeacher" placeholder="Автозаполнение или вручную"></div></div><div class="meta">Кабинет можно изменить вручную. Для бережливого производства указывай его отдельно для каждой пары.</div><div class="field"><label>Бригада</label><select id="fBrigade"><option value="Все">Все</option><option value="1">1-я</option><option value="2">2-я</option><option value="3">3-я</option></select></div><div class="actions"><button class="btn secondary" id="cancel">Отмена</button><button class="btn" id="save">Сохранить</button></div><button class="btn danger hidden" id="delete" style="width:100%;margin-top:9px">Удалить пару</button></div></div>
+<script>
+const dayNames=['Понедельник','Вторник','Среда','Четверг','Пятница','Суббота','Воскресенье'];
+const subjectPresets={
+ 'Здоровый ребёнок':{teacher:'Марфина',room:'ДП'},
+ 'Основы МиИ':{teacher:'Дзюк',room:'БС'},
+ 'Иностранный язык':{teacher:'Мулюкина',room:'204'},
+ 'Английский':{teacher:'',room:'204'},
+ 'Анатомия':{teacher:'Кучина',room:'303'},
+ 'Основы бережливого производства':{teacher:'Аксёнова',room:''},
+ 'Бережливое производство':{teacher:'Аксёнова',room:''}
+};
+const brigadeRules={'Английский':'2','Бережливое производство':'2','Основы бережливого производства':'2','Анатомия':'1','Здоровый ребёнок':'1','Основы МиИ':'1'};
+let data=JSON.parse(localStorage.getItem('college26')||'{"week":"","lessons":[],"history":[]}');data.history=data.history||[];data.tasks=data.tasks||[];data.events=data.events||[];data.subjects=data.subjects||[];let editing=null,editingTask=null,editingEvent=null,editingSubject=null,activeSubject=null;
+const $=id=>document.getElementById(id);function persist(){localStorage.setItem('college26',JSON.stringify(data));render();renderTasks();renderEvents();renderSubjects();renderDashboard();renderEvents()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){ $('weekLabel').value=data.week||'';$('weekTitle').textContent=data.week||'Текущая неделя';$('days').innerHTML=dayNames.map(day=>{let arr=data.lessons.filter(x=>x.day===day).sort((a,b)=>a.start.localeCompare(b.start));return `<section class="day"><div class="daytop"><strong>${day}</strong><span class="count">${arr.length} ${arr.length===1?'пара':arr.length>1&&arr.length<5?'пары':'пар'}</span></div>${arr.length?arr.map(x=>`<div class="lesson"><div class="time">${esc(x.start)}–${esc(x.end)}</div><div><div class="subject">${esc(x.subject)}</div><div class="meta">${x.room?'каб. '+esc(x.room)+' · ':''}${esc(x.teacher||'')}${x.brigade&&x.brigade!=='Все'?' · '+esc(x.brigade)+' бригада':''}</div></div><button class="edit" data-edit="${x.id}">Изм.</button></div>`).join(''):'<div class="empty">Пар пока нет</div>'}</section>`}).join('')}
+function openModal(id=null){editing=id;let x=id?data.lessons.find(y=>y.id===id):null;$('modalTitle').textContent=x?'Изменить пару':'Новая пара';$('fDay').value=x?.day||'Понедельник';$('fSubject').value=x?.subject||'';$('fStart').value=x?.start||'08:30';$('fEnd').value=x?.end||'11:50';$('fRoom').value=x?.room||'';$('fTeacher').value=x?.teacher||'';$('fBrigade').value=x?.brigade||'Все';$('delete').classList.toggle('hidden',!x);$('modal').classList.add('show')}
+function closeModal(){$('modal').classList.remove('show')}
+function taskDateLabel(date){if(!date)return 'Без срока';let d=new Date(date+'T00:00:00'),today=new Date();today.setHours(0,0,0,0);let diff=Math.round((d-today)/86400000);if(diff<0)return 'Просрочено на '+Math.abs(diff)+' дн.';if(diff===0)return 'Сдать сегодня';if(diff===1)return 'Сдать завтра';return 'До сдачи '+d.toLocaleDateString('ru-RU',{day:'numeric',month:'long'});}function renderTasks(){let arr=[...data.tasks].sort((a,b)=>(a.done-b.done)||((a.due||'9999').localeCompare(b.due||'9999')));$('taskList').innerHTML=arr.length?arr.map(t=>{let late=t.due&&!t.done&&t.due<new Date().toISOString().slice(0,10),soon=t.due&&!t.done&&t.due>=new Date().toISOString().slice(0,10)&&t.due<=new Date(Date.now()+86400000).toISOString().slice(0,10);return `<div class="task ${t.done?'done':''}"><input type="checkbox" data-done="${t.id}" ${t.done?'checked':''} aria-label="Выполнено"><div class="taskmain"><div class="tasktitle">${esc(t.title)}</div><div class="taskmeta">${esc(t.subject||'Без предмета')} · <span class="${late?'tasklate':soon?'tasksoon':''}">${taskDateLabel(t.due)}</span>${t.note?' · '+esc(t.note):''}</div></div><button class="edit" data-task-edit="${t.id}">Изм.</button></div>`}).join(''):'<div class="day"><div class="empty">Пока заданий нет. Добавь первое — и дедлайны будут под контролем ✨</div></div>';}function openTask(id=null){editingTask=id;let t=id?data.tasks.find(x=>x.id===id):null;$('taskModalTitle').textContent=t?'Изменить задание':'Новое задание';$('tTitle').value=t?.title||'';$('tSubject').value=t?.subject||'';$('tDue').value=t?.due||'';$('tNote').value=t?.note||'';$('taskDelete').classList.toggle('hidden',!t);$('taskModal').classList.add('show')}function closeTask(){$('taskModal').classList.remove('show')}$('addTask').onclick=()=>openTask();$('taskCancel').onclick=closeTask;$('taskModal').addEventListener('click',e=>{if(e.target===$('taskModal'))closeTask()});$('taskSave').onclick=()=>{let title=$('tTitle').value.trim();if(!title){alert('Напиши, что нужно сделать');return}let t={id:editingTask||String(Date.now()),title,subject:$('tSubject').value.trim(),due:$('tDue').value,note:$('tNote').value.trim(),done:editingTask?!!data.tasks.find(x=>x.id===editingTask)?.done:false};if(editingTask)data.tasks=data.tasks.map(x=>x.id===editingTask?t:x);else data.tasks.push(t);closeTask();persist()};$('taskDelete').onclick=()=>{if(confirm('Удалить задание?')){data.tasks=data.tasks.filter(x=>x.id!==editingTask);closeTask();persist()}};$('taskList').onclick=e=>{let b=e.target.closest('[data-task-edit]');if(b)openTask(b.dataset.taskEdit);let c=e.target.closest('[data-done]');if(c){let t=data.tasks.find(x=>x.id===c.dataset.done);if(t){t.done=c.checked;persist()}}}
+
+
+const initialSubjects=['Здоровый ребёнок','Основы МиИ','Иностранный язык','Английский','Анатомия','Основы бережливого производства'];
+initialSubjects.forEach(name=>{if(!data.subjects.some(s=>s.name===name))data.subjects.push({id:'preset-'+name,name,topics:[]})});
+function topicPercent(topics){
+ if(!topics.length)return 0;
+ let score=topics.reduce((n,t)=>n+(t.status==='done'?1:t.status==='learning'?0.5:0),0);
+ return Math.round(score/topics.length*100);
+}
+
+function setActiveTab(tab){
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
+ ['home','schedule','homework','events','subjects','rules','about'].forEach(t=>{
+  let view=$(t+'View');if(view)view.classList.toggle('hidden',t!==tab);
+ });
+}
+function renderDashboard(){
+ let now=new Date(),todayIndex=(now.getDay()+6)%7,nowMinutes=now.getHours()*60+now.getMinutes();
+ $('todayLabel').textContent=now.toLocaleDateString('ru-RU',{day:'numeric',month:'long'});
+ let upcoming=[];
+ for(let offset=0;offset<7;offset++){
+  let day=dayNames[(todayIndex+offset)%7];
+  data.lessons.filter(x=>x.day===day).forEach(x=>{
+   let mins=Number((x.start||'00:00').slice(0,2))*60+Number((x.start||'00:00').slice(3,5));
+   if(offset>0||mins>=nowMinutes)upcoming.push({...x,offset,mins});
+  });
+  if(upcoming.length)break;
+ }
+ upcoming.sort((a,b)=>a.mins-b.mins);
+ let lesson=upcoming[0];
+ $('dashLesson').textContent=lesson?lesson.subject:'Пар пока нет';
+ $('dashLessonMeta').textContent=lesson?`${lesson.offset===0?'Сегодня':dayNames[(todayIndex+lesson.offset)%7]} · ${lesson.start}–${lesson.end}${lesson.room?' · каб. '+lesson.room:''}`:'Добавь расписание, чтобы увидеть ближайшую пару.';
+ let tasks=[...data.tasks].filter(t=>!t.done).sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999'));
+ let task=tasks[0];
+ $('dashTask').textContent=task?task.title:'Нет активных заданий';
+ $('dashTaskMeta').textContent=task?`${task.subject||'Без предмета'} · ${task.due?taskDateLabel(task.due):'Без срока'}`:'Все задания выполнены — либо пока ничего не задано.';
+ let events=[...data.events].filter(e=>e.date).sort((a,b)=>a.date.localeCompare(b.date));
+ let event=events[0];
+ $('dashEvent').textContent=event?event.title:'Нет запланированных событий';
+ $('dashEventMeta').textContent=event?`${event.type} · ${event.subject||'Без предмета'} · ${eventCountdown(event.date)}`:'Добавь дату зачёта или контрольной.';
+ let total=data.subjects.reduce((n,s)=>n+s.topics.length,0);
+ let score=data.subjects.reduce((n,s)=>n+s.topics.reduce((v,t)=>v+(t.status==='done'?1:t.status==='learning'?0.5:0),0),0);
+ let pct=total?Math.round(score/total*100):0;
+ $('dashProgress').textContent=pct+'%';
+ $('dashProgressFill').style.width=pct+'%';
+ $('dashProgressMeta').textContent=`${total} тем во всех предметах`;
+}
+
+function renderSubjects(){
+ let total=data.subjects.reduce((n,s)=>n+s.topics.length,0);
+ let score=data.subjects.reduce((n,s)=>n+s.topics.reduce((v,t)=>v+(t.status==='done'?1:t.status==='learning'?0.5:0),0),0);
+ let pct=total?Math.round(score/total*100):0;
+ $('overallProgress').innerHTML=`<div class="daytop"><strong>Общая подготовка</strong><span class="count">${pct}%</span></div><div class="progressbar"><div class="progressfill" style="width:${pct}%"></div></div><div class="subjectstats">${total} ${total===1?'тема':total>1&&total<5?'темы':'тем'} во всех предметах</div>`;
+ $('subjectList').innerHTML=data.subjects.length?data.subjects.map(s=>{
+  let p=topicPercent(s.topics),done=s.topics.filter(t=>t.status==='done').length;
+  return `<div class="subjectcard"><div class="subjectcardtop"><div class="subjectcardname">${esc(s.name)}</div><button class="edit" data-subject-open="${esc(s.id)}">Открыть</button></div><div class="subjectstats">${done} из ${s.topics.length} тем выучено · ${p}%</div><div class="progressbar"><div class="progressfill" style="width:${p}%"></div></div></div>`;
+ }).join(''):'<div class="day"><div class="empty">Пока нет предметов. Добавь первый!</div></div>';
+}
+function openSubjectEditor(id=null){
+ editingSubject=id;let s=id?data.subjects.find(x=>x.id===id):null;
+ $('subjectModalTitle').textContent=s?'Изменить предмет':'Новый предмет';
+ $('sName').value=s?.name||'';$('subjectModal').classList.add('show');
+}
+function openSubjectDetail(id){
+ activeSubject=id;let s=data.subjects.find(x=>x.id===id);if(!s)return;
+ $('subjectDetailTitle').textContent=s.name;$('topicNew').value='';
+ renderTopicList();$('subjectDetailModal').classList.add('show');
+}
+function renderTopicList(){
+ let s=data.subjects.find(x=>x.id===activeSubject);if(!s)return;
+ $('topicList').innerHTML=s.topics.length?s.topics.map((t,i)=>`<div class="topicrow"><div class="topicname">${esc(t.name)}</div><select data-topic-status="${i}" aria-label="Статус темы"><option value="new" ${t.status==='new'?'selected':''}>Не начинал</option><option value="learning" ${t.status==='learning'?'selected':''}>Изучаю</option><option value="done" ${t.status==='done'?'selected':''}>Выучено</option></select><button class="edit" data-topic-edit="${i}">✎</button><button class="edit" data-topic-delete="${i}">×</button></div>`).join(''):'<div class="empty">Тем пока нет. Добавь первую тему ниже.</div>';
+}
+$('addSubject').onclick=()=>openSubjectEditor();
+$('subjectCancel').onclick=()=> $('subjectModal').classList.remove('show');
+$('subjectSave').onclick=()=>{
+ let name=$('sName').value.trim();if(!name){alert('Впиши название предмета');return}
+ if(data.subjects.some(s=>s.name.toLowerCase()===name.toLowerCase()&&s.id!==editingSubject)){alert('Такой предмет уже есть');return}
+ if(editingSubject){let s=data.subjects.find(x=>x.id===editingSubject);if(s)s.name=name}
+ else data.subjects.push({id:String(Date.now()),name,topics:[]});
+ $('subjectModal').classList.remove('show');persist();
+};
+$('subjectList').onclick=e=>{let b=e.target.closest('[data-subject-open]');if(b)openSubjectDetail(b.dataset.subjectOpen)};
+$('subjectDetailClose').onclick=()=> $('subjectDetailModal').classList.remove('show');
+$('topicAdd').onclick=()=>{
+ let name=$('topicNew').value.trim();if(!name){alert('Впиши название темы');return}
+ let s=data.subjects.find(x=>x.id===activeSubject);if(!s)return;
+ s.topics.push({name,status:'new'});$('topicNew').value='';persist();renderTopicList();
+};
+$('topicList').onchange=e=>{
+ let sel=e.target.closest('[data-topic-status]');if(!sel)return;
+ let s=data.subjects.find(x=>x.id===activeSubject),t=s?.topics[Number(sel.dataset.topicStatus)];
+ if(t){t.status=sel.value;persist();renderTopicList()}
+};
+$('topicList').onclick=e=>{
+ let s=data.subjects.find(x=>x.id===activeSubject);if(!s)return;
+ let edit=e.target.closest('[data-topic-edit]'),del=e.target.closest('[data-topic-delete]');
+ if(edit){let i=Number(edit.dataset.topicEdit),name=prompt('Изменить название темы',s.topics[i]?.name||'');if(name&&name.trim()){s.topics[i].name=name.trim();persist();renderTopicList()}}
+ if(del){let i=Number(del.dataset.topicDelete);if(confirm('Удалить эту тему?')){s.topics.splice(i,1);persist();renderTopicList()}}
+};
+$('subjectRemove').onclick=()=>{
+ let s=data.subjects.find(x=>x.id===activeSubject);if(!s)return;
+ if(confirm('Удалить предмет и все его темы?')){data.subjects=data.subjects.filter(x=>x.id!==activeSubject);$('subjectDetailModal').classList.remove('show');persist()}
+};
+
+function eventCountdown(date){
+ if(!date)return 'Дата не указана';
+ let target=new Date(date+'T00:00:00'),today=new Date();today.setHours(0,0,0,0);
+ let diff=Math.round((target-today)/86400000);
+ if(diff<0)return 'Прошло '+Math.abs(diff)+' дн.';
+ if(diff===0)return 'Сегодня';
+ if(diff===1)return 'Завтра';
+ return 'Осталось '+diff+' дн.';
+}
+function renderEvents(){
+ let arr=[...data.events].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
+ $('eventList').innerHTML=arr.length?arr.map(x=>{
+  let d=x.date?new Date(x.date+'T00:00:00'):null;
+  let day=d?d.toLocaleDateString('ru-RU',{day:'2-digit'}):'—';
+  let month=d?d.toLocaleDateString('ru-RU',{month:'short'}):'';
+  let past=x.date&&x.date<new Date().toISOString().slice(0,10);
+  return `<div class="event"><div class="eventdate"><strong>${day}</strong><span>${esc(month)}</span></div><div class="eventmain"><div class="eventtitle">${esc(x.title)}</div><div class="eventmeta">${esc(x.type)} · ${esc(x.subject||'Без предмета')}${x.note?' · '+esc(x.note):''}</div><div class="eventcount ${past?'eventpast':''}">${eventCountdown(x.date)}</div></div><button class="edit" data-event-edit="${x.id}">Изм.</button></div>`;
+ }).join(''):'<div class="day"><div class="empty">Пока событий нет. Добавь дату первого зачёта или контрольной ✨</div></div>';
+}
+function openEvent(id=null){
+ editingEvent=id;let x=id?data.events.find(y=>y.id===id):null;
+ $('eventModalTitle').textContent=x?'Изменить событие':'Новое событие';
+ $('eTitle').value=x?.title||'';$('eSubject').value=x?.subject||'';$('eType').value=x?.type||'Зачёт';$('eDate').value=x?.date||'';$('eNote').value=x?.note||'';
+ $('eventDelete').classList.toggle('hidden',!x);$('eventModal').classList.add('show');
+}
+function closeEvent(){$('eventModal').classList.remove('show')}
+$('addEvent').onclick=()=>openEvent();
+$('eventCancel').onclick=closeEvent;
+$('eventModal').addEventListener('click',e=>{if(e.target===$('eventModal'))closeEvent()});
+$('eventSave').onclick=()=>{
+ let title=$('eTitle').value.trim(),date=$('eDate').value;
+ if(!title){alert('Впиши название события');return}
+ if(!date){alert('Выбери дату события');return}
+ let x={id:editingEvent||String(Date.now()),title,subject:$('eSubject').value.trim(),type:$('eType').value,date,note:$('eNote').value.trim()};
+ if(editingEvent)data.events=data.events.map(y=>y.id===editingEvent?x:y);else data.events.push(x);
+ closeEvent();persist();
+};
+$('eventDelete').onclick=()=>{if(confirm('Удалить событие?')){data.events=data.events.filter(x=>x.id!==editingEvent);closeEvent();persist()}};
+$('eventList').onclick=e=>{let b=e.target.closest('[data-event-edit]');if(b)openEvent(b.dataset.eventEdit)};
+
+$('addLesson').onclick=()=>openModal();$('cancel').onclick=closeModal;$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeModal()});$('save').onclick=()=>{let subject=$('fSubject').value.trim(),start=$('fStart').value,end=$('fEnd').value;if(!subject){alert('Впиши название предмета');return}if(end<=start){alert('Время окончания должно быть позже начала');return}let x={id:editing||String(Date.now()),day:$('fDay').value,subject,start,end,room:$('fRoom').value.trim(),teacher:$('fTeacher').value.trim(),brigade:$('fBrigade').value};if(editing)data.lessons=data.lessons.map(y=>y.id===editing?x:y);else data.lessons.push(x);closeModal();persist()};$('delete').onclick=()=>{if(confirm('Удалить эту пару?')){data.lessons=data.lessons.filter(x=>x.id!==editing);closeModal();persist()}};
+$('days').onclick=e=>{let b=e.target.closest('[data-edit]');if(b)openModal(b.dataset.edit)};$('weekLabel').onchange=e=>{data.week=e.target.value.trim();persist()};$('copyWeek').onclick=()=>{if(!data.lessons.length){alert('Пока нечего копировать — сначала добавь пары.');return}let next=prompt('Как назвать новую неделю? Например: 22–27 декабря','Новая неделя');if(next===null)return;data.history.push({week:data.week||'Предыдущая неделя',lessons:data.lessons.map(x=>({...x}))});data.lessons=data.lessons.map(x=>({...x,id:String(Date.now()+Math.random())}));data.week=next.trim()||'Новая неделя';persist();alert('Готово! Расписание скопировано. Предыдущая версия сохранена в данных приложения.');};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>setActiveTab(b.dataset.tab));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>setActiveTab(b.dataset.go));
+$('fSubject').addEventListener('change',()=>{let s=$('fSubject').value.trim(),p=subjectPresets[s];if(p){$('fTeacher').value=p.teacher;$('fRoom').value=p.room}if(brigadeRules[s])$('fBrigade').value=brigadeRules[s]});
+// Резервное копирование всех данных приложения.
+$('backupExport').onclick=()=>{
+ try{
+  const payload={app:'COLLEGE / 26',backupVersion:1,createdAt:new Date().toISOString(),data};
+  const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download='college26-backup-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+  $('backupStatus').textContent='Копия подготовлена. Проверь папку «Загрузки» на телефоне.';
+ }catch(err){$('backupStatus').textContent='Не удалось создать копию. Попробуй ещё раз.';}
+};
+$('backupImportBtn').onclick=()=>$('backupFile').click();
+$('backupFile').onchange=async e=>{
+ const file=e.target.files?.[0];if(!file)return;
+ try{
+  const parsed=JSON.parse(await file.text());
+  const incoming=parsed?.data||parsed;
+  if(!incoming||typeof incoming!=='object'||Array.isArray(incoming)||
+     !Array.isArray(incoming.lessons)||
+     (incoming.tasks!==undefined&&!Array.isArray(incoming.tasks))||
+     (incoming.events!==undefined&&!Array.isArray(incoming.events))||
+     (incoming.subjects!==undefined&&!Array.isArray(incoming.subjects))||
+     (incoming.history!==undefined&&!Array.isArray(incoming.history))){
+   throw new Error('Файл не похож на резервную копию COLLEGE / 26');
+  }
+  if(!confirm('Восстановить данные из этой копии? Текущие данные приложения будут заменены.'))return;
+  data={
+   week:typeof incoming.week==='string'?incoming.week:'',
+   lessons:incoming.lessons,
+   history:Array.isArray(incoming.history)?incoming.history:[],
+   tasks:Array.isArray(incoming.tasks)?incoming.tasks:[],
+   events:Array.isArray(incoming.events)?incoming.events:[],
+   subjects:Array.isArray(incoming.subjects)?incoming.subjects:[]
+  };
+  localStorage.setItem('college26',JSON.stringify(data));
+  render();renderTasks();renderEvents();renderSubjects();renderDashboard();
+  $('backupStatus').textContent='Готово! Данные восстановлены.';
+  alert('Резервная копия успешно восстановлена.');
+ }catch(err){
+  $('backupStatus').textContent='Не удалось прочитать файл. Выбери JSON-копию COLLEGE / 26.';
+  alert('Не получилось восстановить копию: файл повреждён или имеет неподходящий формат.');
+ }finally{e.target.value='';}
+};
+
+render();renderTasks();renderEvents();renderSubjects();renderDashboard();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  });
+}
+</script>
+</body></html>
